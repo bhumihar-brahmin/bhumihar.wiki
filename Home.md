@@ -1,1 +1,1 @@
-Welcome to the bhumihar wiki!
+Welcome to the my wiki!
